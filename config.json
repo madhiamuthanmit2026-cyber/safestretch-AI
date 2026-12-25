@@ -1,0 +1,6 @@
+{
+  "segment_length_m": 100,
+  "weights": {"speed_excess": 0.40, "braking": 0.25, "road_context": 0.20, "night_gap": 0.15},
+  "bands": {"high": 60, "moderate": 35},
+  "note": "Illustrative weights and bands. Not validated against crash records."
+}

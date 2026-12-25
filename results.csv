@@ -1,0 +1,16 @@
+segment_id,lat,lon,context,speed_limit,p85,pct_over,risk,band,reasons,action
+1,21.1,79.0,,50,52.5,0.35,20.6,Low,85th-percentile speed 52 km/h vs limit 50; faster at night,Monitor
+2,21.100900000000003,79.0,,50,52.2,0.42,23.2,Low,85th-percentile speed 52 km/h vs limit 50,Monitor
+3,21.1018,79.0,,50,55.6,0.62,28.2,Low,85th-percentile speed 56 km/h vs limit 50; 62% of vehicles over limit,Monitor
+4,21.1027,79.0,junction,50,62.2,0.9,67.3,High,85th-percentile speed 62 km/h vs limit 50; 90% of vehicles over limit; frequent harsh braking; junction,Review junction signs and approach markings
+5,21.1036,79.0,village_entry,40,70.8,1.0,90.2,High,85th-percentile speed 71 km/h vs limit 40; 100% of vehicles over limit; frequent harsh braking; village entry,Review village-entry warning sign; consider rumble strips
+6,21.1045,79.0,village_entry,40,65.0,1.0,84.5,High,85th-percentile speed 65 km/h vs limit 40; 100% of vehicles over limit; frequent harsh braking; village entry; faster at night,Review village-entry warning sign; consider rumble strips
+7,21.105400000000003,79.0,,50,57.4,0.52,35.3,Moderate,85th-percentile speed 57 km/h vs limit 50; 52% of vehicles over limit; faster at night,Monitor
+8,21.1063,79.0,,50,54.0,0.4,23.8,Low,85th-percentile speed 54 km/h vs limit 50,Monitor
+9,21.1072,79.0,curve,40,63.1,1.0,90.4,High,85th-percentile speed 63 km/h vs limit 40; 100% of vehicles over limit; frequent harsh braking; curve; faster at night,Review chevrons and curve warning signs
+10,21.1081,79.0,curve,40,61.1,0.92,77.9,High,85th-percentile speed 61 km/h vs limit 40; 92% of vehicles over limit; frequent harsh braking; curve; faster at night,Review chevrons and curve warning signs
+11,21.109,79.0,,50,57.2,0.52,32.3,Low,85th-percentile speed 57 km/h vs limit 50; 52% of vehicles over limit; faster at night,Monitor
+12,21.1099,79.0,,50,54.2,0.4,27.9,Low,85th-percentile speed 54 km/h vs limit 50; faster at night,Monitor
+13,21.1108,79.0,junction,50,63.4,0.88,70.5,High,85th-percentile speed 63 km/h vs limit 50; 88% of vehicles over limit; frequent harsh braking; junction; faster at night,Review junction signs and approach markings
+14,21.111700000000003,79.0,,50,56.3,0.5,35.1,Moderate,85th-percentile speed 56 km/h vs limit 50; faster at night,Monitor
+15,21.1126,79.0,,50,55.0,0.38,29.1,Low,85th-percentile speed 55 km/h vs limit 50; faster at night,Monitor

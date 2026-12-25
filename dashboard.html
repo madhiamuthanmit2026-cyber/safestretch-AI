@@ -1,0 +1,23 @@
+<html><head><meta charset=utf-8><title>SafeStretch AI</title>
+<link rel=stylesheet href=https://unpkg.com/leaflet/dist/leaflet.css>
+<script src=https://unpkg.com/leaflet/dist/leaflet.js></script></head><body style=margin:0>
+<div style="padding:8px;font:14px sans-serif">SafeStretch AI - SIMULATED sample data. Scores are illustrative; authorities verify on site.</div>
+<div id=map style="height:90vh"></div><script>
+var m=L.map('map').setView([21.106299999999997,79.0],16);
+L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution:'OpenStreetMap contributors'}).addTo(m);
+L.circleMarker([21.1,79.0],{radius:11,color:'green',fillOpacity:.8}).addTo(m).bindPopup(`<b>Segment 1: Low (20.6)</b><br>85th-percentile speed 52 km/h vs limit 50; faster at night<br><i>Suggested review:</i> Monitor`);
+L.circleMarker([21.100900000000003,79.0],{radius:11,color:'green',fillOpacity:.8}).addTo(m).bindPopup(`<b>Segment 2: Low (23.2)</b><br>85th-percentile speed 52 km/h vs limit 50<br><i>Suggested review:</i> Monitor`);
+L.circleMarker([21.1018,79.0],{radius:11,color:'green',fillOpacity:.8}).addTo(m).bindPopup(`<b>Segment 3: Low (28.2)</b><br>85th-percentile speed 56 km/h vs limit 50; 62% of vehicles over limit<br><i>Suggested review:</i> Monitor`);
+L.circleMarker([21.1027,79.0],{radius:11,color:'red',fillOpacity:.8}).addTo(m).bindPopup(`<b>Segment 4: High (67.3)</b><br>85th-percentile speed 62 km/h vs limit 50; 90% of vehicles over limit; frequent harsh braking; junction<br><i>Suggested review:</i> Review junction signs and approach markings`);
+L.circleMarker([21.1036,79.0],{radius:11,color:'red',fillOpacity:.8}).addTo(m).bindPopup(`<b>Segment 5: High (90.2)</b><br>85th-percentile speed 71 km/h vs limit 40; 100% of vehicles over limit; frequent harsh braking; village entry<br><i>Suggested review:</i> Review village-entry warning sign; consider rumble strips`);
+L.circleMarker([21.1045,79.0],{radius:11,color:'red',fillOpacity:.8}).addTo(m).bindPopup(`<b>Segment 6: High (84.5)</b><br>85th-percentile speed 65 km/h vs limit 40; 100% of vehicles over limit; frequent harsh braking; village entry; faster at night<br><i>Suggested review:</i> Review village-entry warning sign; consider rumble strips`);
+L.circleMarker([21.105400000000003,79.0],{radius:11,color:'orange',fillOpacity:.8}).addTo(m).bindPopup(`<b>Segment 7: Moderate (35.3)</b><br>85th-percentile speed 57 km/h vs limit 50; 52% of vehicles over limit; faster at night<br><i>Suggested review:</i> Monitor`);
+L.circleMarker([21.1063,79.0],{radius:11,color:'green',fillOpacity:.8}).addTo(m).bindPopup(`<b>Segment 8: Low (23.8)</b><br>85th-percentile speed 54 km/h vs limit 50<br><i>Suggested review:</i> Monitor`);
+L.circleMarker([21.1072,79.0],{radius:11,color:'red',fillOpacity:.8}).addTo(m).bindPopup(`<b>Segment 9: High (90.4)</b><br>85th-percentile speed 63 km/h vs limit 40; 100% of vehicles over limit; frequent harsh braking; curve; faster at night<br><i>Suggested review:</i> Review chevrons and curve warning signs`);
+L.circleMarker([21.1081,79.0],{radius:11,color:'red',fillOpacity:.8}).addTo(m).bindPopup(`<b>Segment 10: High (77.9)</b><br>85th-percentile speed 61 km/h vs limit 40; 92% of vehicles over limit; frequent harsh braking; curve; faster at night<br><i>Suggested review:</i> Review chevrons and curve warning signs`);
+L.circleMarker([21.109,79.0],{radius:11,color:'green',fillOpacity:.8}).addTo(m).bindPopup(`<b>Segment 11: Low (32.3)</b><br>85th-percentile speed 57 km/h vs limit 50; 52% of vehicles over limit; faster at night<br><i>Suggested review:</i> Monitor`);
+L.circleMarker([21.1099,79.0],{radius:11,color:'green',fillOpacity:.8}).addTo(m).bindPopup(`<b>Segment 12: Low (27.9)</b><br>85th-percentile speed 54 km/h vs limit 50; faster at night<br><i>Suggested review:</i> Monitor`);
+L.circleMarker([21.1108,79.0],{radius:11,color:'red',fillOpacity:.8}).addTo(m).bindPopup(`<b>Segment 13: High (70.5)</b><br>85th-percentile speed 63 km/h vs limit 50; 88% of vehicles over limit; frequent harsh braking; junction; faster at night<br><i>Suggested review:</i> Review junction signs and approach markings`);
+L.circleMarker([21.111700000000003,79.0],{radius:11,color:'orange',fillOpacity:.8}).addTo(m).bindPopup(`<b>Segment 14: Moderate (35.1)</b><br>85th-percentile speed 56 km/h vs limit 50; faster at night<br><i>Suggested review:</i> Monitor`);
+L.circleMarker([21.1126,79.0],{radius:11,color:'green',fillOpacity:.8}).addTo(m).bindPopup(`<b>Segment 15: Low (29.1)</b><br>85th-percentile speed 55 km/h vs limit 50; faster at night<br><i>Suggested review:</i> Monitor`);
+</script></body></html>
